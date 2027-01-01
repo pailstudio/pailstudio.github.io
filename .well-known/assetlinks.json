@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.monsterfriends.game",
+      "sha256_cert_fingerprints": [
+        "64:43:59:2D:A8:55:73:CB:43:C4:DD:AF:22:EE:55:3C:33:F5:23:9F:45:F1:E9:9C:19:5F:92:38:4B:80:AD:46",
+        "64:B4:2D:B0:A0:D8:CD:BF:70:5D:62:68:8C:63:D3:99:2B:69:F8:3F:C9:F6:00:9F:BC:76:C1:04:D3:96:97:CF",
+        "3A:61:09:33:7B:B7:6A:B3:F9:FC:3E:C1:E4:01:BE:3F:90:A4:F9:00:49:C3:73:FB:32:DD:78:FD:DE:B9:B4:10"
+      ]
+    }
+  }
+]
